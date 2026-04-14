@@ -1,0 +1,5 @@
+backend/__pycache__/
+backend/scores.db
+backend/simple_*
+frontend/simple_*
+frontend/basic_*

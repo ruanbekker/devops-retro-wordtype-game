@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>DevOps Typer</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- START -->
+  <div id="start-screen">
+    <h1>DEVOPS TYPER</h1>
+
+    <p>Player Name</p>
+    <input 
+      id="name" 
+      placeholder="YOUR NAME"
+      autocomplete="off"
+      autofocus
+      onkeydown="handleNameEnter(event)"
+    />
+
+    <button onclick="startGame()">START</button>
+  </div>
+
+  <!-- GAME -->
+  <div id="game-screen" class="hidden">
+
+    <div id="sentence-box">
+      <span id="sentence"></span>
+    </div>
+
+    <p>Type the command below</p>
+
+    <input 
+      id="input" 
+      autocomplete="off"
+      autocorrect="off"
+      autocapitalize="off"
+      spellcheck="false"
+      oninput="checkTyping()" 
+    />
+
+    <p class="stats">Time: <span id="time">30</span></p>
+    <p class="stats">Score: <span id="score">0</span></p>
+    <p class="stats">Streak: <span id="streak">0</span></p>
+
+  </div>
+
+  <!-- RESULTS -->
+  <div id="results-screen" class="hidden">
+
+    <h2>GAME OVER</h2>
+
+    <div class="results-box">
+      <p id="final-score"></p>
+      <p id="rank"></p>
+    </div>
+
+    <button onclick="goToStart()">PLAY AGAIN</button>
+
+    <hr>
+
+    <h2>🏆 Top 10</h2>
+    <div id="leaderboard"></div>
+
+    <h2>📅 Today</h2>
+    <div id="leaderboard-daily"></div>
+
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
